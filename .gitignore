@@ -1,0 +1,29 @@
+# Ignore virtual environments
+.venv/
+venv/
+ENV/
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Jupyter/IPython checkpoints
+.ipynb_checkpoints/
+
+# Ignore large local data files (optional — keep only what you need)
+*.zip
+*.tar.gz
+*.gz
+
+# If you have very large geospatial datasets you don’t want online
+# (uncomment if needed)
+# *.gpkg
+# *.shp
+# *.dbf
+# *.shx
+# *.prj
